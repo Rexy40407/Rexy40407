@@ -6,6 +6,10 @@
 <h1 align="center">Hey, I'm Rexy 👋</h1>
 
 <p align="center">
+  <img src="./assets/profile-banner.svg" alt="Rexy — build, explore, iterate" width="100%">
+</p>
+
+<p align="center">
   <strong>I build things, explore ideas, and keep learning.</strong><br>
   Software, experiments and communities — one project at a time.
 </p>
@@ -17,6 +21,16 @@
   ·
   <a href="https://discord.gg/4kYw2WUbNN">Discord</a>
 </p>
+
+---
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">🧭<br><strong>Explore</strong><br><sub>New ideas, new directions</sub></td>
+    <td align="center" width="33%">⚙️<br><strong>Build</strong><br><sub>Useful things, carefully made</sub></td>
+    <td align="center" width="33%">✦<br><strong>Share</strong><br><sub>Open work, honest feedback</sub></td>
+  </tr>
+</table>
 
 ---
 
