@@ -6,8 +6,8 @@
 <h1 align="center">Hey, I'm Rexy 👋</h1>
 
 <p align="center">
-  <strong>I build open-source voice experiences for Discord.</strong><br>
-  From natural-sounding text-to-speech to the tools that keep communities running smoothly.
+  <strong>I build things, explore ideas, and keep learning.</strong><br>
+  Software, experiments and communities — one project at a time.
 </p>
 
 <p align="center">
@@ -20,10 +20,10 @@
 
 ---
 
-### What I'm building
+### What I'm exploring
 
-- **[Vozen](https://github.com/Rexy40407/Vozen_TTS)** — a Discord voice bot that turns typed messages into natural speech.
-- **[Vozen Helper](https://github.com/Rexy40407/Vozen_Helper)** — the companion dashboard for configuration, data and account tools.
+- **[Vozen](https://github.com/Rexy40407/Vozen_TTS)** — an evolving ecosystem of tools and experiments.
+- **[Vozen Helper](https://github.com/Rexy40407/Vozen_Helper)** — a companion dashboard and set of supporting tools.
 
 ### The way I work
 
