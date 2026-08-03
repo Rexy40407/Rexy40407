@@ -41,5 +41,6 @@ No fixed lane — I move between products, experiments and communities, followin
 Clear interfaces · useful defaults · honest feedback · room to experiment
 
 <br>
+<sub>Open to thoughtful collaborations and interesting problems.</sub><br>
 <sub>Have an idea or want to say hi? <a href="https://discord.gg/4kYw2WUbNN">Find me in the community</a>.</sub>
 
