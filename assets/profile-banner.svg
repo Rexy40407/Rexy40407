@@ -1,0 +1,61 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Rexy — build, explore, iterate</title>
+  <desc id="desc">An abstract dark banner with blue and violet light, a subtle grid and orbital lines.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090D14"/>
+      <stop offset="0.55" stop-color="#11182A"/>
+      <stop offset="1" stop-color="#0B0F18"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="120" y1="250" x2="1020" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B8CFF"/>
+      <stop offset="0.52" stop-color="#8E7CFF"/>
+      <stop offset="1" stop-color="#D6A8FF"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 60) rotate(40) scale(330 240)">
+      <stop stop-color="#4F8CFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#4F8CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 250) rotate(-130) scale(330 230)">
+      <stop stop-color="#B477FF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#B477FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#C7D2FE" stroke-opacity="0.08"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="24" fill="url(#surface)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <ellipse cx="170" cy="62" rx="300" ry="190" fill="url(#blueGlow)" filter="url(#blur)"/>
+  <ellipse cx="1010" cy="250" rx="300" ry="190" fill="url(#violetGlow)" filter="url(#blur)"/>
+
+  <path d="M-40 242C160 178 232 274 414 208C585 146 704 24 904 80C1038 118 1082 180 1240 130" stroke="url(#ribbon)" stroke-opacity="0.72" stroke-width="2"/>
+  <path d="M-60 275C147 202 243 302 427 236C602 174 708 67 904 115C1044 149 1090 217 1250 167" stroke="url(#ribbon)" stroke-opacity="0.22" stroke-width="1"/>
+
+  <g opacity="0.75" stroke="#B8C6FF" stroke-width="1">
+    <ellipse cx="930" cy="126" rx="176" ry="62" transform="rotate(-18 930 126)" stroke-opacity="0.22"/>
+    <ellipse cx="930" cy="126" rx="176" ry="62" transform="rotate(34 930 126)" stroke-opacity="0.14"/>
+    <circle cx="930" cy="126" r="5" fill="#D7C7FF" stroke="none"/>
+    <circle cx="1101" cy="74" r="3" fill="#6CA7FF" stroke="none"/>
+    <circle cx="785" cy="163" r="3" fill="#A98CFF" stroke="none"/>
+  </g>
+
+  <g transform="translate(72 76)">
+    <text fill="#F7F8FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="6">REXY</text>
+    <text y="38" fill="#AAB7D8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="4">BUILD · EXPLORE · ITERATE</text>
+    <rect y="68" width="42" height="3" rx="1.5" fill="#8E7CFF"/>
+    <text y="105" fill="#D3DBF2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="1">an ecosystem in motion</text>
+  </g>
+
+  <g opacity="0.6" fill="#C7D2FE">
+    <circle cx="58" cy="48" r="2"/>
+    <circle cx="110" cy="48" r="2"/>
+    <circle cx="1142" cy="250" r="2"/>
+    <circle cx="1090" cy="250" r="2"/>
+  </g>
+</svg>
+
