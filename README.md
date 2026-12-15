@@ -1,6 +1,6 @@
 <img src="./assets/profile-banner-animated.svg" width="100%" alt="Rexy">
 
-**Hi, I'm Rexy.** I build Discord bots and web apps. My work on Vozen spans voice chat, music and moderation.
+**Hi, I'm Rexy.** I like figuring out how things work, trying new tools, and building things I wish I had.
 
 <p align="center">
   <a href="https://vozen.org/"><b>Vozen</b></a> &nbsp; · &nbsp; <a href="https://discord.gg/4kYw2WUbNN">Discord</a> &nbsp; · &nbsp; <a href="https://github.com/Rexy40407?tab=repositories">Repositories</a>
