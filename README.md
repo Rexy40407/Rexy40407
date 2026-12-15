@@ -1,4 +1,4 @@
-<img src="./assets/profile-banner.svg" width="100%" alt="Rexy">
+<img src="./assets/profile-banner-animated.svg" width="100%" alt="Rexy">
 
 **Hi, I'm Rexy.** I build Discord bots and web apps. My work on Vozen spans voice chat, music and moderation.
 
@@ -9,9 +9,9 @@
 ### Projects
 
 <p align="center">
-  <a href="https://vozen.org/tts/"><img width="32%" src="./assets/tts.svg" alt="Vozen TTS"></a>
-  <a href="https://vozen.org/music/"><img width="32%" src="./assets/music.svg" alt="Vozen Music"></a>
-  <a href="https://vozen.org/helper/"><img width="32%" src="./assets/helper.svg" alt="Vozen Helper"></a>
+  <a href="https://vozen.org/tts/"><img width="32%" src="./assets/tts-animated.svg" alt="Vozen TTS"></a>
+  <a href="https://vozen.org/music/"><img width="32%" src="./assets/music-animated.svg" alt="Vozen Music"></a>
+  <a href="https://vozen.org/helper/"><img width="32%" src="./assets/helper-animated.svg" alt="Vozen Helper"></a>
 </p>
 
 ### Tools I use
