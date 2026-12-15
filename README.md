@@ -16,5 +16,4 @@
 
 ### Tools I use
 
-<img src="https://skillicons.dev/icons?i=rust,ts,js,html,css,react,nodejs,discord,git,github,githubactions,docker,vscode&amp;perline=7" alt="Rust, TypeScript, JavaScript, HTML, CSS, React, Node.js, Discord, Git, GitHub, GitHub Actions, Docker and VS Code">
-</p>
+<img src="./assets/tools.svg" alt="Rust, TypeScript, JavaScript, HTML, CSS, React, Node.js, Discord, Git, GitHub, GitHub Actions, Docker and VS Code">
