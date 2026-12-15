@@ -1,61 +1,36 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Rexy — build, explore, iterate</title>
-  <desc id="desc">An abstract dark banner with blue and violet light, a subtle grid and orbital lines.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 178" role="img" aria-labelledby="name">
+  <title id="name">Rexy</title>
+  <rect width="1000" height="178" rx="14" fill="#17181e"/>
+  <text x="44" y="115" fill="#f7f5ee" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="92" letter-spacing="-6">Rexy</text>
+  <circle cx="266" cy="106" r="9" fill="#bba8ff"/>
   <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#090D14"/>
-      <stop offset="0.55" stop-color="#11182A"/>
-      <stop offset="1" stop-color="#0B0F18"/>
-    </linearGradient>
-    <linearGradient id="ribbon" x1="120" y1="250" x2="1020" y2="40" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#5B8CFF"/>
-      <stop offset="0.52" stop-color="#8E7CFF"/>
-      <stop offset="1" stop-color="#D6A8FF"/>
-    </linearGradient>
-    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 60) rotate(40) scale(330 240)">
-      <stop stop-color="#4F8CFF" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#4F8CFF" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 250) rotate(-130) scale(330 230)">
-      <stop stop-color="#B477FF" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#B477FF" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" stroke="#C7D2FE" stroke-opacity="0.08"/>
-    </pattern>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="24"/>
-    </filter>
+    <path id="wave" d="M330 89 C420 89 422 83 464 83 S532 107 572 107 C641 107 638 20 702 20 S777 146 840 146 S898 89 1010 89"/>
   </defs>
-
-  <rect width="1200" height="300" rx="24" fill="url(#surface)"/>
-  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
-  <ellipse cx="170" cy="62" rx="300" ry="190" fill="url(#blueGlow)" filter="url(#blur)"/>
-  <ellipse cx="1010" cy="250" rx="300" ry="190" fill="url(#violetGlow)" filter="url(#blur)"/>
-
-  <path d="M-40 242C160 178 232 274 414 208C585 146 704 24 904 80C1038 118 1082 180 1240 130" stroke="url(#ribbon)" stroke-opacity="0.72" stroke-width="2"/>
-  <path d="M-60 275C147 202 243 302 427 236C602 174 708 67 904 115C1044 149 1090 217 1250 167" stroke="url(#ribbon)" stroke-opacity="0.22" stroke-width="1"/>
-
-  <g opacity="0.75" stroke="#B8C6FF" stroke-width="1">
-    <ellipse cx="930" cy="126" rx="176" ry="62" transform="rotate(-18 930 126)" stroke-opacity="0.22"/>
-    <ellipse cx="930" cy="126" rx="176" ry="62" transform="rotate(34 930 126)" stroke-opacity="0.14"/>
-    <circle cx="930" cy="126" r="5" fill="#D7C7FF" stroke="none"/>
-    <circle cx="1101" cy="74" r="3" fill="#6CA7FF" stroke="none"/>
-    <circle cx="785" cy="163" r="3" fill="#A98CFF" stroke="none"/>
-  </g>
-
-  <g transform="translate(72 76)">
-    <text fill="#F7F8FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="6">REXY</text>
-    <text y="38" fill="#AAB7D8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="4">BUILD · EXPLORE · ITERATE</text>
-    <rect y="68" width="42" height="3" rx="1.5" fill="#8E7CFF"/>
-    <text y="105" fill="#D3DBF2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="1">an ecosystem in motion</text>
-  </g>
-
-  <g opacity="0.6" fill="#C7D2FE">
-    <circle cx="58" cy="48" r="2"/>
-    <circle cx="110" cy="48" r="2"/>
-    <circle cx="1142" cy="250" r="2"/>
-    <circle cx="1090" cy="250" r="2"/>
+  <g fill="none" stroke="#bba8ff" stroke-width="1.5">
+    <use href="#wave" transform="translate(-0.00 0.00) scale(1.0000 1.000)" stroke="rgb(187,168,255)" opacity="1.00"/>
+    <use href="#wave" transform="translate(-2.42 6.67) scale(1.0027 0.925)" stroke="rgb(184,170,255)" opacity="0.98"/>
+    <use href="#wave" transform="translate(-4.83 13.33) scale(1.0054 0.850)" stroke="rgb(181,172,255)" opacity="0.96"/>
+    <use href="#wave" transform="translate(-7.25 20.00) scale(1.0081 0.775)" stroke="rgb(178,174,255)" opacity="0.94"/>
+    <use href="#wave" transform="translate(-9.67 26.67) scale(1.0108 0.700)" stroke="rgb(175,175,255)" opacity="0.92"/>
+    <use href="#wave" transform="translate(-12.08 33.33) scale(1.0135 0.625)" stroke="rgb(172,177,255)" opacity="0.90"/>
+    <use href="#wave" transform="translate(-14.50 40.00) scale(1.0163 0.550)" stroke="rgb(169,179,255)" opacity="0.88"/>
+    <use href="#wave" transform="translate(-16.92 46.67) scale(1.0190 0.475)" stroke="rgb(166,181,255)" opacity="0.86"/>
+    <use href="#wave" transform="translate(-19.33 53.33) scale(1.0217 0.400)" stroke="rgb(163,183,255)" opacity="0.84"/>
+    <use href="#wave" transform="translate(-21.75 60.00) scale(1.0244 0.325)" stroke="rgb(160,184,255)" opacity="0.82"/>
+    <use href="#wave" transform="translate(-24.17 66.67) scale(1.0271 0.250)" stroke="rgb(157,186,255)" opacity="0.80"/>
+    <use href="#wave" transform="translate(-26.58 73.33) scale(1.0298 0.175)" stroke="rgb(154,188,255)" opacity="0.78"/>
+    <use href="#wave" transform="translate(-29.00 80.00) scale(1.0325 0.100)" stroke="rgb(151,190,255)" opacity="0.76"/>
+    <use href="#wave" transform="translate(-31.42 86.67) scale(1.0352 0.025)" stroke="rgb(148,192,255)" opacity="0.74"/>
+    <use href="#wave" transform="translate(-33.83 93.33) scale(1.0379 -0.050)" stroke="rgb(145,194,255)" opacity="0.72"/>
+    <use href="#wave" transform="translate(-36.25 100.00) scale(1.0406 -0.125)" stroke="rgb(142,196,255)" opacity="0.70"/>
+    <use href="#wave" transform="translate(-38.67 106.67) scale(1.0433 -0.200)" stroke="rgb(139,197,255)" opacity="0.68"/>
+    <use href="#wave" transform="translate(-41.08 113.33) scale(1.0460 -0.275)" stroke="rgb(136,199,255)" opacity="0.66"/>
+    <use href="#wave" transform="translate(-43.50 120.00) scale(1.0488 -0.350)" stroke="rgb(133,201,255)" opacity="0.64"/>
+    <use href="#wave" transform="translate(-45.92 126.67) scale(1.0515 -0.425)" stroke="rgb(130,203,255)" opacity="0.62"/>
+    <use href="#wave" transform="translate(-48.33 133.33) scale(1.0542 -0.500)" stroke="rgb(127,205,255)" opacity="0.60"/>
+    <use href="#wave" transform="translate(-50.75 140.00) scale(1.0569 -0.575)" stroke="rgb(124,206,255)" opacity="0.58"/>
+    <use href="#wave" transform="translate(-53.17 146.67) scale(1.0596 -0.650)" stroke="rgb(121,208,255)" opacity="0.56"/>
+    <use href="#wave" transform="translate(-55.58 153.33) scale(1.0623 -0.725)" stroke="rgb(118,210,255)" opacity="0.54"/>
+    <use href="#wave" transform="translate(-58.00 160.00) scale(1.0650 -0.800)" stroke="rgb(115,212,255)" opacity="0.52"/>
   </g>
 </svg>
-

@@ -1,46 +1,23 @@
-<!--
-  Publish this file as README.md in the public repository Rexy40407/Rexy40407.
-  GitHub displays that repository's README at the top of the profile.
--->
+<img src="./assets/profile-banner.svg" width="100%" alt="Rexy">
 
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Rexy — build, explore, iterate" width="100%">
-</p>
+I build Discord bots and web apps. I work on [Vozen](https://vozen.org/), a set of tools for people who run Discord servers.
 
-**`Builder · Explorer · Problem Solver`** *@ [vozen.org](https://vozen.org)*
+## Vozen
 
-I'm Rexy. I like turning ideas into software, trying different tools, and building small pieces that become useful ecosystems over time.
+**[Vozen TTS](https://vozen.org/tts/)** · Reads text messages aloud so you can join a voice chat without a mic.
 
-No fixed lane — I move between products, experiments and communities, following whatever is interesting enough to build.
+**[Vozen Music](https://vozen.org/music/)** · Plays music in Discord voice channels.
 
-<p align="left">
-  <a href="https://vozen.org"><img alt="website" title="Visit vozen.org" src="https://img.shields.io/badge/website-vozen.org-7c5cff?style=for-the-badge&labelColor=111827&logo=googlechrome&logoColor=white"></a>
-  <a href="https://discord.gg/4kYw2WUbNN"><img alt="discord" title="Join the community" src="https://img.shields.io/badge/discord-community-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="https://github.com/Rexy40407?tab=followers"><img alt="followers" title="Follow me" src="https://img.shields.io/github/followers/Rexy40407?style=for-the-badge&label=follow&labelColor=111827&color=236ad3&logo=github"></a>
-</p>
+**[Vozen Helper](https://vozen.org/helper/)** · Brings moderation and server settings into one [dashboard](https://github.com/Rexy40407/painel). <sub>In development</sub>
+
+## Side projects
+
+**[Upgrader Calculator](https://github.com/Rexy40407/upgrader-calculator)** · Change the odds and see how they affect profit and the chance of a losing streak.
+
+**[Nexo Login](https://github.com/Rexy40407/nexo-login)** · A static sign-in prototype for the calculator, built for GitHub Pages.
 
 ---
 
-### 🧰 Tools I enjoy
+I work with Rust, TypeScript, React and Node.js.
 
-<p align="left">
-  <a href="https://github.com/Rexy40407?tab=repositories" title="Tools I use">
-    <img src="https://skillicons.dev/icons?i=rust,ts,js,html,css,react,nodejs,discord" alt="Rust, TypeScript, JavaScript, HTML, CSS, React, Node.js and Discord">
-    <br>
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode" alt="Git, GitHub, GitHub Actions, Docker and VS Code">
-  </a>
-</p>
-
-### 🌱 Current universe
-
-- **[Vozen](https://github.com/Rexy40407/Vozen_TTS)** — an evolving ecosystem of tools, experiments and ideas.
-- **[Vozen Helper](https://github.com/Rexy40407/Vozen_Helper)** — a companion dashboard and supporting toolkit.
-
-### ✦ A few things I value
-
-Clear interfaces · useful defaults · honest feedback · room to experiment
-
-<br>
-<sub>Open to thoughtful collaborations and interesting problems.</sub><br>
-<sub>Have an idea or want to say hi? <a href="https://discord.gg/4kYw2WUbNN">Find me in the community</a>.</sub>
-
+[Discord](https://discord.gg/4kYw2WUbNN) &nbsp; · &nbsp; [All repositories](https://github.com/Rexy40407?tab=repositories)
