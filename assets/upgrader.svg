@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 172">
+<title>Upgrader Calculator</title>
+<rect width="455" height="172" rx="16" fill="#191b24"/>
+<g fill="#ffc477">
+<rect width="455" height="172" rx="16" opacity=".045"/>
+<circle cx="227.5" cy="66" r="48" opacity=".10"/>
+<g transform="translate(227.5 66)" stroke="#ffc477" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<ellipse rx="87" ry="31" transform="rotate(-16)" stroke-width="1.2" opacity=".23"/>
+<circle r="2" cx="-78" cy="27"/><path d="M66 -32h10m-5 -5v10" stroke-width="2.5"/>
+<path d="M-27 24v-10m14 10V6M1 24V10m14 14V0m14 24v-36M-29 1l17-16L1-7l25-22m-15 0h15v14"/>
+</g>
+<path d="M422 31l13 -13m-12 0h12v12" fill="none" stroke="#ffc477" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text fill="#f7f6fb" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle" x="227.5" y="148">Upgrader Calculator</text>
+</svg>

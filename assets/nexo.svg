@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 172">
+<title>Nexo Login</title>
+<rect width="455" height="172" rx="16" fill="#191b24"/>
+<g fill="#fc9ec2">
+<rect width="455" height="172" rx="16" opacity=".045"/>
+<circle cx="227.5" cy="66" r="48" opacity=".10"/>
+<g transform="translate(227.5 66)" stroke="#fc9ec2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<ellipse rx="87" ry="31" transform="rotate(-16)" stroke-width="1.2" opacity=".23"/>
+<circle r="2" cx="-78" cy="27"/><path d="M66 -32h10m-5 -5v10" stroke-width="2.5"/>
+<rect x="-29" y="-25" width="58" height="50" rx="8"/><path d="M-28-12h56M-20-18h1m6 0h1M-12 8h24m-8-8 8 8-8 8"/>
+</g>
+<path d="M422 31l13 -13m-12 0h12v12" fill="none" stroke="#fc9ec2" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text fill="#f7f6fb" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle" x="227.5" y="148">Nexo Login</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 172">
+<title>Vozen Helper</title>
+<rect width="300" height="172" rx="16" fill="#191b24"/>
+<g fill="#87bcff">
+<rect width="300" height="172" rx="16" opacity=".045"/>
+<circle cx="150.0" cy="66" r="48" opacity=".10"/>
+<g transform="translate(150.0 66)" stroke="#87bcff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<ellipse rx="87" ry="31" transform="rotate(-16)" stroke-width="1.2" opacity=".23"/>
+<circle r="2" cx="-78" cy="27"/><path d="M66 -32h10m-5 -5v10" stroke-width="2.5"/>
+<path d="M0-30q14 9 25 10v17Q25 16 0 30Q-25 16-25-3v-17q11-1 25-10Z"/><path d="M-11 0l8 8L12-8"/>
+</g>
+<path d="M267 31l13 -13m-12 0h12v12" fill="none" stroke="#87bcff" stroke-linecap="round" stroke-width="2.6"/>
+</g>
+<text fill="#f7f6fb" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="middle" x="150.0" y="148">Vozen Helper</text>
+</svg>

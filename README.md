@@ -1,23 +1,20 @@
 <img src="./assets/profile-banner.svg" width="100%" alt="Rexy">
 
-I build Discord bots and web apps. I work on [Vozen](https://vozen.org/), a set of tools for people who run Discord servers.
+<p align="center">
+  <a href="https://vozen.org/"><b>Vozen</b></a> &nbsp; · &nbsp; <a href="https://discord.gg/4kYw2WUbNN">Discord</a> &nbsp; · &nbsp; <a href="https://github.com/Rexy40407?tab=repositories">Repositories</a>
+</p>
 
-## Vozen
+### Projects
 
-**[Vozen TTS](https://vozen.org/tts/)** · Reads text messages aloud so you can join a voice chat without a mic.
+<p align="center">
+  <a href="https://vozen.org/tts/"><img width="32%" src="./assets/tts.svg" alt="Vozen TTS"></a>
+  <a href="https://vozen.org/music/"><img width="32%" src="./assets/music.svg" alt="Vozen Music"></a>
+  <a href="https://vozen.org/helper/"><img width="32%" src="./assets/helper.svg" alt="Vozen Helper"></a>
+  <br>
+  <a href="https://github.com/Rexy40407/upgrader-calculator"><img width="48.5%" src="./assets/upgrader.svg" alt="Upgrader Calculator"></a>
+  <a href="https://github.com/Rexy40407/nexo-login"><img width="48.5%" src="./assets/nexo.svg" alt="Nexo Login"></a>
+</p>
 
-**[Vozen Music](https://vozen.org/music/)** · Plays music in Discord voice channels.
+### Tools I use
 
-**[Vozen Helper](https://vozen.org/helper/)** · Brings moderation and server settings into one [dashboard](https://github.com/Rexy40407/painel). <sub>In development</sub>
-
-## Side projects
-
-**[Upgrader Calculator](https://github.com/Rexy40407/upgrader-calculator)** · Change the odds and see how they affect profit and the chance of a losing streak.
-
-**[Nexo Login](https://github.com/Rexy40407/nexo-login)** · A static sign-in prototype for the calculator, built for GitHub Pages.
-
----
-
-I work with Rust, TypeScript, React and Node.js.
-
-[Discord](https://discord.gg/4kYw2WUbNN) &nbsp; · &nbsp; [All repositories](https://github.com/Rexy40407?tab=repositories)
+<img src="https://skillicons.dev/icons?i=rust,ts,js,html,css,react,nodejs,discord,git,github,githubactions,docker,vscode&amp;perline=7" alt="Rust, TypeScript, JavaScript, HTML, CSS, React, Node.js, Discord, Git, GitHub, GitHub Actions, Docker and VS Code">
