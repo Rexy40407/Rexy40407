@@ -5,9 +5,9 @@
 ### Projects
 
 <p align="center">
-  <a href="https://vozen.org/tts/"><img width="32%" src="./assets/tts-animated.svg?v=2" alt="Vozen TTS"></a>
-  <a href="https://vozen.org/music/"><img width="32%" src="./assets/music-animated.svg?v=2" alt="Vozen Music"></a>
-  <a href="https://vozen.org/helper/"><img width="32%" src="./assets/helper-animated.svg?v=2" alt="Vozen Helper"></a>
+  <a href="https://vozen.org/tts/"><img width="32%" src="./assets/vozen-tts.svg" alt="Vozen TTS"></a>
+  <a href="https://vozen.org/music/"><img width="32%" src="./assets/vozen-music.svg" alt="Vozen Music"></a>
+  <a href="https://vozen.org/helper/"><img width="32%" src="./assets/vozen-helper.svg" alt="Vozen Helper"></a>
 </p>
 
 ### Tools I use
