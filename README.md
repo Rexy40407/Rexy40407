@@ -2,10 +2,6 @@
 
 **Hi, I'm Rexy.** I like figuring out how things work, trying new tools, and building things I wish I had.
 
-<p align="center">
-  <a href="https://vozen.org/"><b>Vozen</b></a> &nbsp; · &nbsp; <a href="https://discord.gg/4kYw2WUbNN">Discord</a> &nbsp; · &nbsp; <a href="https://github.com/Rexy40407?tab=repositories">Repositories</a>
-</p>
-
 ### Projects
 
 <p align="center">
